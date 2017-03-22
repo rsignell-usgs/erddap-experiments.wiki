@@ -37,9 +37,6 @@ http://gamone.whoi.edu/erddap/tabledap/netcdf_d8f6_674a_1427.graph?longitude%2Cl
 * temperature at all stations within last hour of maximum time and elevation greater than 2000 m:
 http://gamone.whoi.edu/erddap/tabledap/netcdf_d8f6_674a_1427.graph?longitude%2Clatitude%2Ctemperature&time%3E=2017-03-21T18%3A44%3A00Z&altitude%3E=2000&.draw=markers&.marker=5%7C5&.color=0x000000&.colorBar=%7C%7C%7C%7C%7C&.bgColor=0xffccccff
 
-* temperature at all stations within last hour of maximum time and elevation greater than 2000 m:
-http://gamone.whoi.edu/erddap/tabledap/netcdf_d8f6_674a_1427.graph?longitude%2Clatitude%2Ctemperature&time%3E=2017-03-21T18%3A44%3A00Z&altitude%3E=2000&.draw=markers&.marker=5%7C5&.color=0x000000&.colorBar=%7C%7C%7C%7C%7C&.bgColor=0xffccccff
-
 * wind speeds greater than 10 m/s at all stations within last hour of maximum time:
 http://gamone.whoi.edu/erddap/tabledap/netcdf_d8f6_674a_1427.graph?longitude%2Clatitude%2Ctemperature&time%3E=2017-03-21T18%3A44%3A00Z&windSpeed%3E=10&.draw=markers&.marker=5%7C5&.color=0x000000&.colorBar=%7C%7C%7C%7C%7C&.bgColor=0xffccccff
 
